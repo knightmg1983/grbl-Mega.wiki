@@ -1,1 +1,1 @@
-This update is meant to output the spindle PWM on 5V pin D6 with a frequency of 15.6 kHz. Pin D6 on the Arduino Mega coincides with servo Pin2.
+This update is meant to output the spindle PWM on 5V pin D6 with a frequency of 15.6 kHz. Pin D6 on the Arduino Mega coincides with servo Pin2 on the ramps 1.4 board. This was done to allow 5V PWM instead of using the 12V outputs that were used previously.
